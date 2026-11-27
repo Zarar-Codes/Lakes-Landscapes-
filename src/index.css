@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  /* Verified Lakes Landscapes Brand Palette (extracted directly from lakeslandscapes.ca) */
+  --color-brand-primary: #00471C;
+  --color-brand-primary-dark: #013A17;
+  --color-brand-secondary: #3D7252;
+  --color-brand-accent: #FCB614;
+  --color-brand-sage: #B7C9BE;
+  --color-brand-sage-mid: #7A9E88;
+  --color-brand-canvas: #F4F4F4;
+  --color-brand-border: #E1E1E1;
+  --color-brand-stone: #D9D9D9;
+  --color-brand-ink: #080808;
+  --color-brand-muted: #5F6360;
+
+  /* Proposed Supporting Architectural Tones (derived from verified brand palette) */
+  --color-surface-white: #FFFFFF;
+  --color-surface-obsidian: #0D1912;
+  --color-surface-obsidian-elevated: #14241B;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-brand-canvas);
+    color: var(--color-brand-ink);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #FCB614;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
